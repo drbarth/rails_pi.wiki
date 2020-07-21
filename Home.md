@@ -1,4 +1,4 @@
 Welcome to the rails_pi wiki!
 
-[[Installing Postgresql]]
+* [[Installing Postgresql]]
 
