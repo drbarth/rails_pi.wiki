@@ -10,4 +10,4 @@ Steps for installing Postgresql on a Pi.
 * `createdb <database_name>`
 * `psql`
   * `ALTER USER <user> WITH ENCRYPTED PASSWORD '<password>';`
-  * `GRANT ALL PRIVILEGES ON DATABASE rails_class TO <user>;`
+  * `GRANT ALL PRIVILEGES ON DATABASE <database_name> TO <user>;`
